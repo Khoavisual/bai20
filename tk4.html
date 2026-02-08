@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Tab View - TK4</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        
+        .tab-buttons {
+            margin-bottom: 10px;
+        }
+
+        .tab-buttons button {
+            padding: 10px 20px;
+            border: none;
+            background: #ddd;
+            cursor: pointer;
+            margin-right: 5px;
+        }
+
+        .tab-buttons button:hover {
+            background: #bbb;
+        }
+
+        
+        .tab-content {
+            display: none;
+            padding: 15px;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Tab View (CSS / JavaScript)</h2>
+
+    <div class="tab-buttons">
+        <button onclick="openTab('tab1')">Tab 1</button>
+        <button onclick="openTab('tab2')">Tab 2</button>
+        <button onclick="openTab('tab3')">Tab 3</button>
+    </div>
+
+    <div id="tab1" class="tab-content">
+        <h3>Nội dung Tab 1</h3>
+        <p>Nguyễn Đăng Khoa231A010360</p>
+    </div>
+
+    <div id="tab2" class="tab-content">
+        <h3>Nội dung Tab 2</h3>
+        <p>Đẳng cấp TOP 1 VHU</p>
+    </div>
+
+    <div id="tab3" class="tab-content">
+        <h3>Nội dung Tab 3</h3>
+        <p>Khoa Đẹp Trai</p>
+    </div>
+
+    <script>
+        function openTab(tabName) {
+            document.querySelectorAll(".tab-content")
+                .forEach(c => c.style.display = "none");
+
+            document.getElementById(tabName).style.display = "block";
+        }
+
+        
+        openTab('tab1');
+    </script>
+
+</body>
+</html>
